@@ -1,3 +1,5 @@
+# ~/.skhdrc
+# https://github.com/asmvik/skhd
 
 # prevent skhd from monitoring events for specific applications.
 #
@@ -17,9 +19,15 @@
 #     "finder"      : false
 # ]
 
-# open Terminal, blazingly fast compared to iTerm/Hyper
-cmd + ctrl - return : /Applications/kitty.app/Contents/MacOS/kitty --single-instance -d ~
-
 # open Browser 
 # cmd + shift - return : open -n -a "Google Chrome" 
 cmd + shift - return : open -n -a "Safari" 
+
+cmd + shift - t : open -a Terminal
+cmd + shift - m : open -a Mail
+cmd + shift - b : open -a Safari
+
+cmd + shift - f : osascript -e 'tell application "Finder" to make new Finder window' -e 'tell application "Finder" to activate'
+
+# open Terminal, blazingly fast compared to iTerm/Hyper
+cmd + shift - return : /Applications/kitty.app/Contents/MacOS/kitty --single-instance -d ~
